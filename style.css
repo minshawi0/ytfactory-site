@@ -1,0 +1,4 @@
+body{font:17px/1.6 system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:3rem 1.25rem;color:#1c2024;background:#fff}
+h1{font-size:1.9rem;line-height:1.2}h2{font-size:1.15rem;margin-top:2rem}a{color:#0b5cad}
+footer{margin-top:3rem;font-size:.9rem}
+@media (prefers-color-scheme:dark){body{color:#e6e8ea;background:#15181b}a{color:#7db8f0}}
